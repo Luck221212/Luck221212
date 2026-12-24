@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t">
+<title id="t">Lucas Andrade, desenvolvedor back-end júnior, Python e Flask</title>
+<style>
+.s{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:20px}
+.l{animation:l 12s infinite both}
+.l2{animation-name:l2}.l3{animation-name:l3}.l4{animation-name:l4}.l5{animation-name:l5}
+.c{animation:c 1s steps(1) infinite}
+.d{stroke-dasharray:6 10;animation:d 1.2s linear infinite}
+@keyframes l{0%,3%{opacity:0}6%,95%{opacity:1}100%{opacity:0}}
+@keyframes l2{0%,13%{opacity:0}16%,95%{opacity:1}100%{opacity:0}}
+@keyframes l3{0%,23%{opacity:0}26%,95%{opacity:1}100%{opacity:0}}
+@keyframes l4{0%,33%{opacity:0}36%,95%{opacity:1}100%{opacity:0}}
+@keyframes l5{0%,43%{opacity:0}46%,95%{opacity:1}100%{opacity:0}}
+@keyframes c{50%{fill:transparent}}
+@keyframes d{to{stroke-dashoffset:-16}}
+@media (prefers-reduced-motion:reduce){.l,.c,.d{animation:none}}
+</style>
+<rect width="1200" height="340" rx="14" fill="#0b1f2a"/>
+<g class="s">
+<text x="56" y="104" font-size="54" font-weight="700" fill="#fff">Lucas Andrade</text>
+<text x="56" y="150" font-size="28" fill="#ffd43b">Desenvolvedor Back-end Júnior</text>
+</g>
+<g fill="none" stroke="#5aa9d6" stroke-width="3"><path class="d" d="M164 236H222M330 236H388"/></g>
+<g fill="#12303f" stroke="#5aa9d6" stroke-width="2">
+<rect x="56" y="204" width="108" height="64" rx="8"/><rect x="222" y="204" width="108" height="64" rx="8"/>
+<path d="M388 214v44c0 7 24 12 54 12s54-5 54-12v-44"/><ellipse cx="442" cy="214" rx="54" ry="12"/>
+</g>
+<g class="s" font-size="19" fill="#fff" text-anchor="middle"><text x="110" y="242">Cliente</text><text x="276" y="242">Flask</text><text x="442" y="250">SQLite</text></g>
+<rect x="590" y="40" width="554" height="260" rx="10" fill="#06131a" stroke="#234657"/>
+<text class="m" x="614" y="72" fill="#7f9dac" style="font-size:16px">barbearia / terminal</text>
+<path d="M590 88H1144" stroke="#234657"/>
+<g class="m" fill="#d7e6ee">
+<text class="l" x="614" y="124"><tspan fill="#ffd43b">$</tspan> flask --app app run</text>
+<text class="l l2" x="614" y="160">GET  /api/horarios <tspan x="1080" fill="#6fdc8c">200</tspan></text>
+<text class="l l3" x="614" y="196">POST /api/agendamentos <tspan x="1080" fill="#6fdc8c">201</tspan></text>
+<text class="l l4" x="614" y="232">POST /api/espera <tspan x="1080" fill="#6fdc8c">201</tspan></text>
+<text class="l l5" x="614" y="268"><tspan fill="#ffd43b">$</tspan> buscando vaga júnior<tspan class="c" dx="4" fill="#ffd43b">█</tspan></text>
+</g>
+</svg>
